@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hello there 👋
 
-<!--
-**kaganpmk/kaganpmk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Full-stack developer by day ☼ and a game developer by night ☾
 
-Here are some ideas to get you started:
+Co-founder at [Pamuk Tech](https://pamuktech.com);
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building [Ligio](https://ligio.app) — a tournament platform for real competitions;
+
+- ⚙️ Daily drivers: **Next.js**, **.NET**, **Rust**, **Expo**
+- 🌍 Mostly active in **web**, **Windows desktop** and **game development**
+- 🛠️ Built: [Ligio](https://ligio.app), [SysDash](https://github.com/kaganpmk/sysdash), [Transparent Folder](https://github.com/kaganpmk/transparent-folder)
+- 🧩 Open source: [orchestra](https://github.com/kaganpmk/orchestra) — my plugin, now in the official Hermes catalog ([PR #170411](https://github.com/NousResearch/hermes-agent/pull/170411)) · also a contributor to [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+- 💬 Reach me at [alperpamuk.me](https://alperpamuk.me) · [kaganalperpamuk@gmail.com](mailto:kaganalperpamuk@gmail.com)
